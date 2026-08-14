@@ -28,6 +28,8 @@ The strongest customer traffic occurs between **7:00 AM and 10:00 AM**, with tra
 
 Traffic drops considerably after 10:00 AM and remains relatively stable through much of the afternoon. This makes the morning period the most important operating window for staffing and product preparation.
 
+Review late-evening profitability, particularly after 7:00 PM, by comparing revenue with staffing and operating costs. If these hours consistently generate insufficient contribution to cover operating expenses, management could test earlier closing times.
+
 ### 3. Coffee and tea are the core traffic drivers
 
 Coffee generated **58,416 transactions** and tea generated **45,449 transactions**. Together, these two categories account for approximately **70% of all transactions**.
