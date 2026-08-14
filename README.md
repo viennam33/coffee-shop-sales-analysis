@@ -18,6 +18,10 @@ Monthly revenue increased from **$81,678 in January to $166,486 in June, a 104% 
 
 ![Total Revenue by Month](images/revenue-by-month.jpg)
 
+<p align="center">
+  <img src="images/revenue-by-month.jpg" alt="Total Revenue by Month" width="650">
+</p>
+
 This growth suggests that inventory and staffing decisions based on earlier months may quickly become outdated as demand increases.
 
 ### 2. Customer traffic is heavily concentrated in the morning
