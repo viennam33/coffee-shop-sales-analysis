@@ -16,7 +16,7 @@ The analysis is presented through an **interactive Excel dashboard**. Users can 
 
 Monthly revenue increased from **$81,678 in January to $166,486 in June, a 104% increase**. After a slight decline in February, revenue increased every month through June, with particularly strong growth between April and May.
 
-<img src="images/revenue-by-month.jpg" alt="Total Revenue by Month" width="650">
+<img src="images/revenue-by-month.jpg" alt="Total Revenue by Month" width="550">
 
 This growth suggests that inventory and staffing decisions based on earlier months may quickly become outdated as demand increases.
 
@@ -24,7 +24,7 @@ This growth suggests that inventory and staffing decisions based on earlier mont
 
 The strongest customer traffic occurs between **7:00 AM and 10:00 AM**, with transactions rising sharply during the morning and reaching their highest level at 10:00 AM with **18,545 transactions**.
 
-<img src="images/transactions-by-hour.jpg" alt="Total Revenue by Month" width="650">
+<img src="images/transactions-by-hour.jpg" alt="Total Revenue by Month" width="550">
 
 Traffic drops considerably after 10:00 AM and remains relatively stable through much of the afternoon. This makes the morning period the most important operating window for staffing and product preparation.
 
@@ -32,7 +32,7 @@ Traffic drops considerably after 10:00 AM and remains relatively stable through 
 
 Coffee generated **58,416 transactions** and tea generated **45,449 transactions**. Together, these two categories account for approximately **70% of all transactions**.
 
-<img src="images/transactions-by-category.jpg" alt="Total Revenue by Month" width="650">
+<img src="images/transactions-by-category.jpg" alt="Total Revenue by Month" width="550">
 
 Bakery products are the next-largest category with **22,796 transactions**, creating an opportunity to pair food purchases with the store's high-volume beverage categories.
 
@@ -42,7 +42,7 @@ Brewed Chai Tea had the highest transaction volume among the top products with *
 
 Barista Espresso had fewer transactions at **16,403**, but generated **$91,406 in revenue**, the highest revenue among the products shown.
 
-<img src="images/top-products.png" alt="Total Revenue by Month" width="650">
+<img src="images/top-15.png" alt="Total Revenue by Month" width="550">
 
 This difference shows why product decisions should consider both **customer demand and revenue contribution** rather than ranking products by transaction volume alone.
 
@@ -50,7 +50,7 @@ This difference shows why product decisions should consider both **customer dema
 
 Transactions range from **20,510 on Saturday to 21,701 on Friday**, a relatively narrow difference compared with the much larger variation in customer traffic by hour.
 
-<img src="images/transactions-by-day.jpg" alt="Total Revenue by Month" width="650">
+<img src="images/transactions-by-day.jpg" alt="Total Revenue by Month" width="550">
 
 This suggests that company-wide staffing decisions should place greater emphasis on **time of day** than on day of week. Individual store patterns can still differ, so managers can use the dashboard's location filter to evaluate their specific location.
 
