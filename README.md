@@ -110,8 +110,6 @@ This allows each store manager to move from a company-wide view to the operating
 
 [View Interactive Excel Dashboard](https://1drv.ms/x/c/fffe1bf0e25e649b/IQDhI5_EunqBTaNEs0Zeah7YAVQIvESmVTMHgmbUaI7pYpQ?e=7KOXOq)
 
-![Interactive Excel Dashboard](images/dashboard.png)
-
 ## Business Questions
 
 The analysis was designed to answer practical operating questions:
