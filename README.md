@@ -1,12 +1,10 @@
 # Coffee Shop Sales and Customer Traffic Analysis
 
-## The Decision
+## Overview
 
-How should coffee shop managers adjust staffing, inventory, and product promotions based on when customers visit, what they buy, and how demand changes across store locations?
+Analyzed approximately **149K transactions across three coffee shop locations** to determine how managers could improve staffing, inventory planning, and product promotions.
 
-This project analyzes approximately **149K transactions** across three coffee shop locations to identify the sales and customer traffic patterns most useful for staffing, inventory planning, and product promotion decisions.
-
-The analysis is presented through an **interactive Excel dashboard**. Users can select a store using the **location slicer**, and the dashboard updates to show the sales patterns, customer traffic, product performance, and stakeholder recommendations for the selected location.
+I built an **interactive Excel dashboard** with a location slicer that updates KPIs, sales trends, traffic patterns, product performance, and recommendations for each store.
 
 ![Coffee Shop Sales Dashboard](images/dashboard.png)
 
@@ -92,37 +90,20 @@ Overall transaction volume is relatively balanced across the week, while custome
 
 **Recommended action:** Build base staffing plans around hourly demand first, then use location-specific patterns to make additional adjustments for each store.
 
-## Explore the Interactive Dashboard
+## Interactive Dashboard
 
-The Excel dashboard allows stakeholders to explore the analysis without relying only on the overall company results.
+The dashboard allows stakeholders to filter by store location and explore:
 
-Using the **store location slicer**, users can select an individual coffee shop location and dynamically update the dashboard to examine:
-
-* Revenue and transaction performance
-* Monthly sales trends
-* Customer traffic by hour
-* Customer traffic by day of week
-* Product category performance
-* Top-selling products
-* Location-specific stakeholder recommendations
-
-This allows each store manager to move from a company-wide view to the operating patterns most relevant to their own location.
+- Revenue and transaction KPIs
+- Monthly revenue trends
+- Traffic by hour and day
+- Product category performance
+- Top products by volume and revenue
+- Store-specific recommendations
 
 ### View the Dashboard
 
 [View Interactive Excel Dashboard](https://1drv.ms/x/c/fffe1bf0e25e649b/IQDhI5_EunqBTaNEs0Zeah7YAVQIvESmVTMHgmbUaI7pYpQ?e=7KOXOq)
-
-## Business Questions
-
-The analysis was designed to answer practical operating questions:
-
-* When does customer traffic peak?
-* How should staffing and product preparation respond to peak periods?
-* Which product categories drive the majority of transactions?
-* Which individual products contribute the most transaction volume and revenue?
-* How has revenue changed over time?
-* Do sales and traffic patterns differ across store locations?
-* How should managers adjust staffing, inventory, and product strategies for their individual locations?
 
 ## Technical Approach
 
@@ -130,8 +111,6 @@ The analysis was designed to answer practical operating questions:
 * **Analysis:** Revenue trends, transaction volume by hour and day, product category performance, individual product performance, and store-level comparisons
 * **Dashboard:** Interactive Excel dashboard with PivotTables, PivotCharts, location slicers, KPI summaries, and stakeholder recommendations that update based on the selected store
 * **Tools:** Microsoft Excel, PivotTables, PivotCharts
-
-The workbook includes the source data, supporting PivotTables, analysis, and interactive dashboard so the findings and recommendations can be traced back to the underlying results.
 
 ## Data Source
 
