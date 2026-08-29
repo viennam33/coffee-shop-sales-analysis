@@ -14,7 +14,9 @@ The analysis points to **morning staffing and preparation, demand-based inventor
 
 Revenue more than doubled from January to June, while customer traffic is concentrated in the **7–10 AM morning rush**, making demand growth and peak-hour operations key planning considerations.
 
-**Coffee and tea account for approximately 70% of transactions**, creating a strong cross-selling opportunity with bakery products. Product volume does not always translate into higher revenue, reinforcing the need to evaluate **both customer demand and revenue contribution**.
+**Coffee and tea account for approximately 70% of transactions**, creating a strong cross-selling opportunity with bakery products.  
+
+Product popularity does not always translate into higher revenue. **Barista Espresso generated $91,406 from 16,403 transactions**, exceeding **Brewed Chai Tea's $77,082 from 17,183 transactions**, reinforcing the importance of evaluating both transaction volume and revenue contribution.
 
 ## Explore the Dashboard
 
@@ -49,8 +51,6 @@ Coffee and tea dominate transaction volume, while bakery is the third-largest pr
 Test beverage-and-bakery bundles or point-of-sale recommendations and measure whether they increase **average transaction value** before scaling the strategy.
 
 <img src="images/transactions-by-category.jpg" alt="Total Revenue by Month" width="550">
-
-**Additional insight:** Product popularity does not always translate into higher revenue. **Barista Espresso generated $91,406 from 16,403 transactions**, exceeding **Brewed Chai Tea's $77,082 from 17,183 transactions**, reinforcing the importance of evaluating both transaction volume and revenue contribution.
 
 ## How I Built It
 
