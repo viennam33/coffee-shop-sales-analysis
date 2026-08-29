@@ -12,9 +12,9 @@ The analysis points to **morning staffing and preparation, demand-based inventor
 |---|---|---|---|
 | ~149K | 3 | +104% | 7–10 AM |
 
-Revenue increased from **$81,678 in January to $166,486 in June, a 104% increase**, while customer traffic is heavily concentrated between **7:00 AM and 10:00 AM**, with 10:00 AM reaching **18,545 transactions**.
+Revenue more than doubled from January to June, while customer traffic is concentrated in the **7–10 AM morning rush**, making demand growth and peak-hour operations key planning considerations.
 
-Coffee and tea account for approximately **70% of all transactions**, creating an opportunity to use high-volume beverages to support bakery cross-selling. Product volume alone, however, does not determine financial contribution: **Barista Espresso generated $91,406 in revenue despite fewer transactions than Brewed Chai Tea.**
+**Coffee and tea account for approximately 70% of transactions**, creating a strong cross-selling opportunity with bakery products. Product volume does not always translate into higher revenue, reinforcing the need to evaluate **both customer demand and revenue contribution**.
 
 ## Explore the Dashboard
 
