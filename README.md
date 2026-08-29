@@ -1,117 +1,63 @@
 # Coffee Shop Sales and Customer Traffic Analysis
 
-## Overview
+## The Decision
 
-Analyzed approximately **149K transactions across three coffee shop locations** to determine how managers could improve staffing, inventory planning, and product promotions.
+How should coffee shop managers adjust staffing, inventory, and product strategy as demand changes across locations and throughout the day?
 
-I built an **interactive Excel dashboard** with a location slicer that updates KPIs, sales trends, traffic patterns, product performance, and recommendations for each store.
+The analysis points to **morning staffing and preparation, demand-based inventory planning, and beverage-driven cross-selling** as the strongest opportunities to improve store operations and revenue.
 
-![Coffee Shop Sales Dashboard](images/dashboard.png)
+## What the Business Needs to Know
 
-## Key Findings
+| Transactions | Locations | Jan–Jun Revenue Growth | Peak Traffic |
+|---|---|---|---|
+| ~149K | 3 | +104% | 7–10 AM |
 
-### 1. Revenue more than doubled from January to June
+Revenue increased from **$81,678 in January to $166,486 in June, a 104% increase**, while customer traffic is heavily concentrated between **7:00 AM and 10:00 AM**, with 10:00 AM reaching **18,545 transactions**.
 
-Monthly revenue increased from **$81,678 in January to $166,486 in June, a 104% increase**. After a slight decline in February, revenue increased every month through June, with particularly strong growth between April and May.
+Coffee and tea account for approximately **70% of all transactions**, creating an opportunity to use high-volume beverages to support bakery cross-selling. Product volume alone, however, does not determine financial contribution: **Barista Espresso generated $91,406 in revenue despite fewer transactions than Brewed Chai Tea.**
 
-<img src="images/revenue-by-month.jpg" alt="Total Revenue by Month" width="550">
+## Explore the Dashboard
 
-This growth suggests that inventory and staffing decisions based on earlier months may quickly become outdated as demand increases.
-
-### 2. Customer traffic is heavily concentrated in the morning
-
-The strongest customer traffic occurs between **7:00 AM and 10:00 AM**, with transactions rising sharply during the morning and reaching their highest level at 10:00 AM with **18,545 transactions**.
-
-<img src="images/transactions-by-hour.jpg" alt="Total Revenue by Month" width="550">
-
-Traffic drops considerably after 10:00 AM and remains relatively stable through much of the afternoon. This makes the morning period the most important operating window for staffing and product preparation.
-
-Review late-evening profitability, particularly after 7:00 PM, by comparing revenue with staffing and operating costs. If these hours consistently generate insufficient contribution to cover operating expenses, management could test earlier closing times.
-
-### 3. Coffee and tea are the core traffic drivers
-
-Coffee generated **58,416 transactions** and tea generated **45,449 transactions**. Together, these two categories account for approximately **70% of all transactions**.
-
-<img src="images/transactions-by-category.jpg" alt="Total Revenue by Month" width="550">
-
-Bakery products are the next-largest category with **22,796 transactions**, creating an opportunity to pair food purchases with the store's high-volume beverage categories.
-
-### 4. The most popular product is not necessarily the highest revenue contributor
-
-Brewed Chai Tea had the highest transaction volume among the top products with **17,183 transactions**, generating **$77,082 in revenue**.
-
-Barista Espresso had fewer transactions at **16,403**, but generated **$91,406 in revenue**, the highest revenue among the products shown.
-
-<img src="images/top-15.png" alt="Total Revenue by Month" width="550">
-
-This difference shows why product decisions should consider both **customer demand and revenue contribution** rather than ranking products by transaction volume alone.
-
-### 5. Overall transaction volume is relatively balanced across the week
-
-Transactions range from **20,510 on Saturday to 21,701 on Friday**, a relatively narrow difference compared with the much larger variation in customer traffic by hour.
-
-<img src="images/transactions-by-day.jpg" alt="Total Revenue by Month" width="550">
-
-This suggests that company-wide staffing decisions should place greater emphasis on **time of day** than on day of week. Individual store patterns can still differ, so managers can use the dashboard's location filter to evaluate their specific location.
-
-## Recommendations
-
-### 1. Concentrate staffing and preparation around the morning rush
-
-Customer traffic rises sharply during the morning and reaches its highest level at 10:00 AM.
-
-**Recommended action:** Schedule stronger front-line coverage during the morning rush and complete preparation of high-demand beverages and supplies before peak traffic begins.
-
-Managers should use the location slicer to evaluate the traffic pattern for their individual store rather than assuming that every location requires identical staffing.
-
-### 2. Adjust inventory planning as demand grows
-
-Revenue increased **104% from January to June**, indicating that demand at the end of the period was substantially higher than at the beginning.
-
-**Recommended action:** Use recent sales trends when setting inventory and preparation levels rather than relying on a fixed average from earlier months. Particular attention should be given to coffee and tea products because they account for the majority of transactions.
-
-### 3. Use high-volume beverages to support cross-selling
-
-Coffee and tea account for approximately **70% of transactions**, while bakery products represent the third-largest product category.
-
-**Recommended action:** Test beverage-and-bakery bundles or point-of-sale recommendations that encourage customers purchasing coffee or tea to add a bakery item.
-
-The results should then be measured to determine whether bundling increases average transaction value rather than assuming that the promotion will automatically increase revenue.
-
-### 4. Evaluate products using both volume and revenue
-
-The product analysis shows that transaction volume alone does not determine a product's financial contribution. Barista Espresso generated more revenue than Brewed Chai Tea despite having fewer transactions.
-
-**Recommended action:** Consider both transaction volume and revenue when selecting products for promotions, menu placement, or featured offers. High-volume products can help drive customer traffic, while higher-revenue products may provide opportunities to increase transaction value.
-
-### 5. Prioritize hourly demand while allowing for store-level differences
-
-Overall transaction volume is relatively balanced across the week, while customer traffic varies substantially by hour.
-
-**Recommended action:** Build base staffing plans around hourly demand first, then use location-specific patterns to make additional adjustments for each store.
-
-## Interactive Dashboard
-
-The dashboard allows stakeholders to filter by store location and explore:
-
-- Revenue and transaction KPIs
-- Monthly revenue trends
-- Traffic by hour and day
-- Product category performance
-- Top products by volume and revenue
-- Store-specific recommendations
-
-### View the Dashboard
+The interactive Excel dashboard allows managers to filter by location and compare revenue trends, customer traffic, product performance, and store-specific recommendations.
 
 [View Interactive Excel Dashboard](https://1drv.ms/x/c/fffe1bf0e25e649b/IQDhI5_EunqBTaNEs0Zeah7YAVQIvESmVTMHgmbUaI7pYpQ?e=7KOXOq)
 
-## Technical Approach
+![Coffee Shop Sales Dashboard](images/dashboard.png)
 
-* **Data:** Approximately 149K coffee shop transactions covering January through June across three store locations
-* **Analysis:** Revenue trends, transaction volume by hour and day, product category performance, individual product performance, and store-level comparisons
-* **Dashboard:** Interactive Excel dashboard with PivotTables, PivotCharts, location slicers, KPI summaries, and stakeholder recommendations that update based on the selected store
-* **Tools:** Microsoft Excel, PivotTables, PivotCharts
+## Recommended Actions
 
-## Data Source
+### 1. Align staffing and preparation with peak demand
 
-Dataset: **Coffee Shop Sales** from Maven Analytics Data Playground.
+Customer traffic is concentrated between **7:00 AM and 10:00 AM**, reaching its highest level at 10:00 AM.
+
+Prioritize staffing and product preparation before the morning rush, then use the dashboard's location filter to adjust coverage for individual stores.
+
+<img src="images/transactions-by-hour.jpg" alt="Total Revenue by Month" width="550">
+
+### 2. Adjust inventory as demand grows
+
+Revenue increased **104% from January to June**, making inventory decisions based on earlier months increasingly unreliable.
+
+Use recent sales trends to set inventory and preparation levels, with particular attention to coffee and tea products that account for approximately **70% of transactions**.
+
+<img src="images/revenue-by-month.jpg" alt="Total Revenue by Month" width="550">
+
+### 3. Test beverage-driven cross-selling
+
+Coffee and tea dominate transaction volume, while bakery is the third-largest product category.
+
+Test beverage-and-bakery bundles or point-of-sale recommendations and measure whether they increase **average transaction value** before scaling the strategy.
+
+<img src="images/transactions-by-category.jpg" alt="Total Revenue by Month" width="550">
+
+
+<img src="images/top-15.png" alt="Total Revenue by Month" width="550">
+
+<img src="images/transactions-by-day.jpg" alt="Total Revenue by Month" width="550">
+
+## How I Built It
+
+- **Excel:** Cleaned and analyzed approximately 149K transactions using PivotTables, PivotCharts, and Excel formulas.
+- **Dashboard:** Built an interactive location-filtered dashboard covering revenue trends, hourly and daily traffic, product performance, and store-level insights.
+- **Decision Support:** Created dynamic stakeholder recommendations that update based on the selected store location.
+- **Tools:** Microsoft Excel, PivotTables, PivotCharts
