@@ -16,7 +16,8 @@ Revenue more than doubled from January to June, while customer traffic is concen
 
 **Coffee and tea account for approximately 70% of transactions**, creating a strong cross-selling opportunity with bakery products.  
 
-Product popularity does not always translate into higher revenue. **Barista Espresso generated $91,406 from 16,403 transactions**, exceeding **Brewed Chai Tea's $77,082 from 17,183 transactions**, reinforcing the importance of evaluating both transaction volume and revenue contribution.
+Product popularity does not always translate into higher revenue.  
+**Barista Espresso generated $91,406 from 16,403 transactions**, exceeding **Brewed Chai Tea's $77,082 from 17,183 transactions**, reinforcing the importance of evaluating both transaction volume and revenue contribution.
 
 ## Explore the Dashboard
 
