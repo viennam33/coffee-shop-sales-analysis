@@ -20,9 +20,9 @@ Coffee and tea account for approximately **70% of all transactions**, creating a
 
 The interactive Excel dashboard allows managers to filter by location and compare revenue trends, customer traffic, product performance, and store-specific recommendations.
 
-[View Interactive Excel Dashboard](https://1drv.ms/x/c/fffe1bf0e25e649b/IQDhI5_EunqBTaNEs0Zeah7YAVQIvESmVTMHgmbUaI7pYpQ?e=7KOXOq)
-
 ![Coffee Shop Sales Dashboard](images/dashboard.png)
+
+[View Interactive Excel Dashboard](https://1drv.ms/x/c/fffe1bf0e25e649b/IQDhI5_EunqBTaNEs0Zeah7YAVQIvESmVTMHgmbUaI7pYpQ?e=7KOXOq)
 
 ## Recommended Actions
 
@@ -50,10 +50,7 @@ Test beverage-and-bakery bundles or point-of-sale recommendations and measure wh
 
 <img src="images/transactions-by-category.jpg" alt="Total Revenue by Month" width="550">
 
-
-<img src="images/top-15.png" alt="Total Revenue by Month" width="550">
-
-<img src="images/transactions-by-day.jpg" alt="Total Revenue by Month" width="550">
+**Additional insight:** Product popularity does not always translate into higher revenue. **Barista Espresso generated $91,406 from 16,403 transactions**, exceeding **Brewed Chai Tea's $77,082 from 17,183 transactions**, reinforcing the importance of evaluating both transaction volume and revenue contribution.
 
 ## How I Built It
 
