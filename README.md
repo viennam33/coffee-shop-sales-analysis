@@ -28,7 +28,7 @@ Use the location slicer to explore revenue, transaction volume, hourly and daily
 
 Monthly revenue increased from **$81,678 in January to $166,486 in June (+104%)**, following a February dip. Earlier sales levels may underestimate current inventory and preparation needs.
 
-[View monthly revenue chart](images/revenue-by-month.jpg)
+![Monthly revenue, January–June 2023](images/revenue-by-month.jpg)
 
 ### 3.2. Morning demand varies by location
 
@@ -42,7 +42,7 @@ Across all stores, **45.2% of transactions occurred during the 7–10 AM hours**
 
 Lower Manhattan has the highest morning demand concentration and revenue per transaction, despite recording the fewest transactions. A single staffing plan across locations could overlook these differences.
 
-[View hourly transaction chart](images/transactions-by-hour.jpg)
+![Transactions by hour](images/transactions-by-hour.jpg)
 
 ### 3.3. Product volume and revenue tell different stories
 
@@ -50,7 +50,9 @@ Coffee and tea account for **69.7% of transactions**, while bakery is the third-
 
 Barista Espresso generated **$91,406 from 16,403 transactions**, compared with Brewed Chai Tea's **$77,082 from 17,183 transactions**. Product strategy should consider both popularity and revenue contribution, not volume alone.
 
-[View product category chart](images/transactions-by-category.jpg) · [View top 15 products](images/top-15.png)
+![Transactions by product category](images/transactions-by-category.jpg)
+
+![Top 15 products](images/top-15.png)
 
 ## 4. Business Recommendations
 
