@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" role="img" aria-labelledby="title description">
+<title id="title">Transactions by product category and Top 15 products</title>
+<desc id="description">Category transaction counts on the left, top 15 products by transaction volume with revenue on the right.</desc>
+<rect width="1000" height="480" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#253445">
+<text x="250" y="43" font-size="24" font-weight="600" text-anchor="middle">Transactions by Product Category</text>
+<text x="750" y="43" font-size="24" font-weight="600" text-anchor="middle">Top 15 Products</text>
+<text x="166" y="96" text-anchor="end" font-size="16">Coffee</text><rect x="177" y="79" width="242" height="24" fill="#4472C4"/><text x="425" y="96" font-size="16" font-weight="500">58,416</text>
+<text x="166" y="138" text-anchor="end" font-size="16">Tea</text><rect x="177" y="121" width="188.28160093125172" height="24" fill="#4472C4"/><text x="371.2816009312517" y="138" font-size="16" font-weight="500">45,449</text>
+<text x="166" y="180" text-anchor="end" font-size="16">Bakery</text><rect x="177" y="163" width="94.4370035606683" height="24" fill="#4472C4"/><text x="277.4370035606683" y="180" font-size="16" font-weight="500">22,796</text>
+<text x="166" y="222" text-anchor="end" font-size="16">Drinking Chocolate</text><rect x="177" y="205" width="47.50849082443166" height="24" fill="#4472C4"/><text x="230.50849082443165" y="222" font-size="16" font-weight="500">11,468</text>
+<text x="166" y="264" text-anchor="end" font-size="16">Flavours</text><rect x="177" y="247" width="28.12893727745823" height="24" fill="#4472C4"/><text x="211.12893727745822" y="264" font-size="16" font-weight="500">6,790</text>
+<text x="166" y="306" text-anchor="end" font-size="16">Coffee beans</text><rect x="177" y="289" width="7.262154204327581" height="24" fill="#4472C4"/><text x="190.26215420432757" y="306" font-size="16" font-weight="500">1,753</text>
+<text x="166" y="348" text-anchor="end" font-size="16">Loose Tea</text><rect x="177" y="331" width="5.012667762256916" height="24" fill="#4472C4"/><text x="188.0126677622569" y="348" font-size="16" font-weight="500">1,210</text>
+<text x="166" y="390" text-anchor="end" font-size="16">Branded</text><rect x="177" y="373" width="3.094597370583402" height="24" fill="#4472C4"/><text x="186.09459737058341" y="390" font-size="16" font-weight="500">747</text>
+<text x="166" y="432" text-anchor="end" font-size="16">Packaged Chocolate</text><rect x="177" y="415" width="2.0174952067926593" height="24" fill="#4472C4"/><text x="185.01749520679266" y="432" font-size="16" font-weight="500">487</text>
+<rect x="513" y="64" width="474" height="27" rx="2" fill="#4472C4"/>
+<g fill="#ffffff" font-size="16" font-weight="600"><text x="522" y="83">Product</text><text x="864" y="83" text-anchor="end">Transactions</text><text x="977" y="83" text-anchor="end">Revenue</text></g>
+<rect x="513" y="91.0" width="474" height="24.4" fill="#F1F5FA"/><g font-size="16"><text x="522" y="108.0">Brewed Chai tea</text><text x="864" y="108.0" text-anchor="end">17,183</text><text x="977" y="108.0" text-anchor="end">$77,082</text></g>
+<rect x="513" y="115.4" width="474" height="24.4" fill="#FFFFFF"/><g font-size="16"><text x="522" y="132.4">Gourmet brewed coffee</text><text x="864" y="132.4" text-anchor="end">16,912</text><text x="977" y="132.4" text-anchor="end">$70,035</text></g>
+<rect x="513" y="139.8" width="474" height="24.4" fill="#F1F5FA"/><g font-size="16"><text x="522" y="156.8">Barista Espresso</text><text x="864" y="156.8" text-anchor="end">16,403</text><text x="977" y="156.8" text-anchor="end">$91,406</text></g>
+<rect x="513" y="164.2" width="474" height="24.4" fill="#FFFFFF"/><g font-size="16"><text x="522" y="181.2">Hot chocolate</text><text x="864" y="181.2" text-anchor="end">11,468</text><text x="977" y="181.2" text-anchor="end">$72,416</text></g>
+<rect x="513" y="188.6" width="474" height="24.4" fill="#F1F5FA"/><g font-size="16"><text x="522" y="205.6">Brewed Black tea</text><text x="864" y="205.6" text-anchor="end">11,350</text><text x="977" y="205.6" text-anchor="end">$47,932</text></g>
+<rect x="513" y="213.0" width="474" height="24.4" fill="#FFFFFF"/><g font-size="16"><text x="522" y="230.0">Brewed herbal tea</text><text x="864" y="230.0" text-anchor="end">11,245</text><text x="977" y="230.0" text-anchor="end">$47,540</text></g>
+<rect x="513" y="237.4" width="474" height="24.4" fill="#F1F5FA"/><g font-size="16"><text x="522" y="254.4">Scone</text><text x="864" y="254.4" text-anchor="end">10,173</text><text x="977" y="254.4" text-anchor="end">$36,866</text></g>
+<rect x="513" y="261.8" width="474" height="24.4" fill="#FFFFFF"/><g font-size="16"><text x="522" y="278.8">Organic brewed coffee</text><text x="864" y="278.8" text-anchor="end">8,489</text><text x="977" y="278.8" text-anchor="end">$37,747</text></g>
+<rect x="513" y="286.2" width="474" height="24.4" fill="#F1F5FA"/><g font-size="16"><text x="522" y="303.2">Drip coffee</text><text x="864" y="303.2" text-anchor="end">8,477</text><text x="977" y="303.2" text-anchor="end">$31,984</text></g>
+<rect x="513" y="310.6" width="474" height="24.4" fill="#FFFFFF"/><g font-size="16"><text x="522" y="327.6">Premium brewed coffee</text><text x="864" y="327.6" text-anchor="end">8,135</text><text x="977" y="327.6" text-anchor="end">$38,781</text></g>
+<rect x="513" y="335.0" width="474" height="24.4" fill="#F1F5FA"/><g font-size="16"><text x="522" y="352.0">Pastry</text><text x="864" y="352.0" text-anchor="end">6,912</text><text x="977" y="352.0" text-anchor="end">$25,656</text></g>
+<rect x="513" y="359.4" width="474" height="24.4" fill="#FFFFFF"/><g font-size="16"><text x="522" y="376.4">Biscotti</text><text x="864" y="376.4" text-anchor="end">5,711</text><text x="977" y="376.4" text-anchor="end">$19,794</text></g>
+<rect x="513" y="383.8" width="474" height="24.4" fill="#F1F5FA"/><g font-size="16"><text x="522" y="400.8">Brewed Green tea</text><text x="864" y="400.8" text-anchor="end">5,671</text><text x="977" y="400.8" text-anchor="end">$23,853</text></g>
+<rect x="513" y="408.2" width="474" height="24.4" fill="#FFFFFF"/><g font-size="16"><text x="522" y="425.2">Regular syrup</text><text x="864" y="425.2" text-anchor="end">4,979</text><text x="977" y="425.2" text-anchor="end">$6,085</text></g>
+<rect x="513" y="432.6" width="474" height="24.4" fill="#F1F5FA"/><g font-size="16"><text x="522" y="449.6">Sugar free syrup</text><text x="864" y="449.6" text-anchor="end">1,811</text><text x="977" y="449.6" text-anchor="end">$2,324</text></g>
+</g></svg>
