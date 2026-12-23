@@ -1,60 +1,75 @@
 # Coffee Shop Sales and Customer Traffic Analysis
 
-## The Decision
+## 1. Business Objective
 
-How should coffee shop managers adjust staffing, inventory, and product strategy as demand changes across locations and throughout the day?
+How can coffee shop managers use sales and transaction data to align staffing, inventory, and product strategy with demand across three locations?
 
-The analysis points to **morning staffing and preparation, demand-based inventory planning, and beverage-driven cross-selling** as the strongest opportunities to improve store operations and revenue.
+## 2. Executive Summary
 
-## What the Business Needs to Know
+Analyzed **149,116 transactions** generating **$698,812 in revenue** from January to June 2023 across Astoria, Hell's Kitchen, and Lower Manhattan.
 
-| Transactions | Locations | Jan–Jun Revenue Growth | Peak Traffic |
-|---|---|---|---|
-| ~149K | 3 | +104% | 7–10 AM |
+| Total Revenue | Transactions | Jan–Jun Revenue Growth | Revenue per Transaction |
+|---:|---:|---:|---:|
+| $698,812 | 149,116 | +104% | $4.69 |
 
-Revenue more than doubled from January to June, while customer traffic is concentrated in the **7–10 AM morning rush**, making demand growth and peak-hour operations key planning considerations.
-
-**Coffee and tea account for approximately 70% of transactions**, creating a strong cross-selling opportunity with bakery products.  
-
-Product popularity does not always translate into higher revenue. For example, **Barista Espresso generated $91,406 from 16,403 transactions**, exceeding **Brewed Chai Tea's $77,082 from 17,183 transactions**, reinforcing the importance of evaluating both transaction volume and revenue contribution.
+**Decision:** Prioritize morning staffing and preparation, adjust inventory to rising demand, and test beverage-and-bakery cross-selling while tailoring decisions to each store.
 
 ## Explore the Dashboard
 
-The interactive Excel dashboard allows managers to filter by location and compare revenue trends, customer traffic, product performance, and store-specific recommendations.
+![Coffee Shop Sales Performance and Transaction Trends | Jan–Jun 2023](images/dashboard.png)
 
-![Coffee Shop Sales Dashboard](images/dashboard.png)
+[**View Interactive Excel Dashboard**](https://1drv.ms/x/c/fffe1bf0e25e649b/IQDhI5_EunqBTaNEs0Zeah7YAVQIvESmVTMHgmbUaI7pYpQ?e=7KOXOq)
 
-[View Interactive Excel Dashboard](https://1drv.ms/x/c/fffe1bf0e25e649b/IQDhI5_EunqBTaNEs0Zeah7YAVQIvESmVTMHgmbUaI7pYpQ?e=7KOXOq)
+Use the location slicer to explore revenue, transaction volume, hourly and daily demand patterns, and product performance for individual stores or all three locations.
 
-## Recommended Actions
+## 3. Key Findings
 
-### 1. Align staffing and preparation with peak demand
+### 3.1. Revenue more than doubled in six months
 
-Customer traffic is concentrated between **7:00 AM and 10:00 AM**, reaching its highest level at 10:00 AM.
+Monthly revenue increased from **$81,678 in January to $166,486 in June (+104%)**, following a February dip. Earlier sales levels may underestimate current inventory and preparation needs.
 
-Prioritize staffing and product preparation before the morning rush, then use the dashboard's location filter to adjust coverage for individual stores.
+[View monthly revenue chart](images/revenue-by-month.jpg)
 
-<img src="images/transactions-by-hour.jpg" alt="Total Revenue by Month" width="550">
+### 3.2. Morning demand varies by location
 
-### 2. Adjust inventory as demand grows
+Across all stores, **45.2% of transactions occurred during the 7–10 AM hours**, with the 10 AM hour recording the highest transaction volume (18,545).
 
-Revenue increased **104% from January to June**, making inventory decisions based on earlier months increasingly unreliable.
+| Location | Revenue | Transactions | Share in 7–10 AM hours | Revenue per Transaction |
+|---|---:|---:|---:|---:|
+| Astoria | $232,244 | 50,599 | 38.6% | $4.59 |
+| Hell's Kitchen | $236,511 | 50,735 | 47.5% | $4.66 |
+| Lower Manhattan | $230,057 | 47,782 | 49.8% | $4.81 |
 
-Use recent sales trends to set inventory and preparation levels, with particular attention to coffee and tea products that account for approximately **70% of transactions**.
+Lower Manhattan has the highest morning demand concentration and revenue per transaction, despite recording the fewest transactions. A single staffing plan across locations could overlook these differences.
 
-<img src="images/revenue-by-month.jpg" alt="Total Revenue by Month" width="550">
+[View hourly transaction chart](images/transactions-by-hour.jpg)
 
-### 3. Test beverage-driven cross-selling
+### 3.3. Product volume and revenue tell different stories
 
-Coffee and tea dominate transaction volume, while bakery is the third-largest product category.
+Coffee and tea account for **69.7% of transactions**, while bakery is the third-largest category by transaction volume (22,796). This suggests an opportunity to test beverage-and-bakery cross-selling.
 
-Test beverage-and-bakery bundles or point-of-sale recommendations and measure whether they increase **average transaction value** before scaling the strategy.
+Barista Espresso generated **$91,406 from 16,403 transactions**, compared with Brewed Chai Tea's **$77,082 from 17,183 transactions**. Product strategy should consider both popularity and revenue contribution, not volume alone.
 
-<img src="images/transactions-by-category.jpg" alt="Total Revenue by Month" width="550">
+[View product category chart](images/transactions-by-category.jpg) · [View top 15 products](images/top-15.png)
 
-## How I Built It
+## 4. Business Recommendations
 
-- **Excel:** Cleaned and analyzed approximately 149K transactions using PivotTables, PivotCharts, and Excel formulas.
-- **Dashboard:** Built an interactive location-filtered dashboard covering revenue trends, hourly and daily traffic, product performance, and store-level insights.
-- **Decision Support:** Created dynamic stakeholder recommendations that update based on the selected store location.
-- **Tools:** Microsoft Excel, PivotTables, PivotCharts
+| Priority | Recommended Action | Measure Success |
+|---|---|---|
+| 1 | Schedule staffing and preparation ahead of the morning rush, with coverage tailored to each store | Wait times, transactions per labor hour |
+| 2 | Update inventory planning using recent monthly and store-level sales | Stockouts, waste, product availability |
+| 3 | Test beverage-and-bakery bundles and point-of-sale recommendations | Revenue per transaction, bundle uptake, margin |
+| 4 | Evaluate product performance using revenue, volume, and profitability | Revenue contribution, product margin |
+
+Transaction volume is a proxy for demand, not a count of unique customers. Staffing, inventory, and promotional recommendations should be validated using labor costs, margins, stock levels, and campaign results, which are not included in this dashboard.
+
+## 5. Analytical Approach
+
+- **Data Preparation:** Organized and analyzed 149,116 transaction records in Excel.
+- **Exploratory Analysis:** Calculated revenue, transaction volume, time-based demand patterns, and product performance.
+- **Dashboard Development:** Built an interactive Excel dashboard with PivotTables, PivotCharts, dynamic KPI formulas, and a location slicer.
+- **Decision Support:** Compared location-level demand and sales patterns to identify operational and revenue opportunities.
+
+**Tools:** Microsoft Excel, PivotTables, PivotCharts, Excel formulas, slicers.
+
+**Resources:** [Source Dataset](dataset/Coffee%20Shop%20Sales.xlsx) · [Interactive Excel Dashboard](https://1drv.ms/x/c/fffe1bf0e25e649b/IQDhI5_EunqBTaNEs0Zeah7YAVQIvESmVTMHgmbUaI7pYpQ?e=7KOXOq)
