@@ -28,7 +28,7 @@ Use the location slicer to explore revenue, transaction volume, hourly and daily
 
 Monthly revenue increased from **$81,678 in January to $166,486 in June (+104%)**, following a February dip. Earlier sales levels may underestimate current inventory and preparation needs.
 
-![Monthly revenue, January–June 2023](images/revenue-by-month.jpg)
+![Monthly revenue, January–June 2023](images/revenue-by-month.svg)
 
 ### 3.2. Morning demand varies by location
 
@@ -42,7 +42,7 @@ Across all stores, **45.2% of transactions occurred during the 7–10 AM hours**
 
 Lower Manhattan has the highest morning demand concentration and revenue per transaction, despite recording the fewest transactions. A single staffing plan across locations could overlook these differences.
 
-![Transactions by hour](images/transactions-by-hour.jpg)
+![Transactions by hour](images/transactions-by-hour.svg)
 
 ### 3.3. Product volume and revenue tell different stories
 
