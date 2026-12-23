@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" role="img" aria-labelledby="title description">
+<title id="title">Transactions by Hour (24-Hour Clock)</title><desc id="description">Hourly transaction counts from 6 through 20. Total 149,116.</desc>
+<rect width="1000" height="480" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#253445" text-anchor="middle">
+<text x="500" y="43" font-size="27" font-weight="600">Transactions by Hour (24-Hour Clock)</text>
+<rect x="33" y="332.9159" width="38" height="81.08409999999998" fill="#4472C4"/><text x="52" y="322.9159" font-size="16" font-weight="500">4,594</text><text x="52" y="444" font-size="18" fill="#394758">6</text>
+<rect x="97" y="176.9958" width="38" height="237.0042" fill="#4472C4"/><text x="116" y="166.9958" font-size="16" font-weight="500">13,428</text><text x="116" y="444" font-size="18" fill="#394758">7</text>
+<rect x="161" y="102.40690000000001" width="38" height="311.5931" fill="#4472C4"/><text x="180" y="92.40690000000001" font-size="16" font-weight="500">17,654</text><text x="180" y="444" font-size="18" fill="#394758">8</text>
+<rect x="225" y="100.46540000000005" width="38" height="313.53459999999995" fill="#4472C4"/><text x="244" y="90.46540000000005" font-size="16" font-weight="500">17,764</text><text x="244" y="444" font-size="18" fill="#394758">9</text>
+<rect x="289" y="86.68075000000005" width="38" height="327.31924999999995" fill="#4472C4"/><text x="308" y="76.68075000000005" font-size="16" font-weight="500">18,545</text><text x="308" y="444" font-size="18" fill="#394758">10</text>
+<rect x="353" y="241.6301" width="38" height="172.3699" fill="#4472C4"/><text x="372" y="231.6301" font-size="16" font-weight="500">9,766</text><text x="372" y="444" font-size="18" fill="#394758">11</text>
+<rect x="417" y="260.3038" width="38" height="153.69619999999998" fill="#4472C4"/><text x="436" y="250.30380000000002" font-size="16" font-weight="500">8,708</text><text x="436" y="444" font-size="18" fill="#394758">12</text>
+<rect x="481" y="260.1979" width="38" height="153.8021" fill="#4472C4"/><text x="500" y="250.1979" font-size="16" font-weight="500">8,714</text><text x="500" y="444" font-size="18" fill="#394758">13</text>
+<rect x="545" y="256.33254999999997" width="38" height="157.66745000000003" fill="#4472C4"/><text x="564" y="246.33254999999997" font-size="16" font-weight="500">8,933</text><text x="564" y="444" font-size="18" fill="#394758">14</text>
+<rect x="609" y="255.52065000000002" width="38" height="158.47934999999998" fill="#4472C4"/><text x="628" y="245.52065000000002" font-size="16" font-weight="500">8,979</text><text x="628" y="444" font-size="18" fill="#394758">15</text>
+<rect x="673" y="253.50855" width="38" height="160.49145" fill="#4472C4"/><text x="692" y="243.50855" font-size="16" font-weight="500">9,093</text><text x="692" y="444" font-size="18" fill="#394758">16</text>
+<rect x="737" y="259.65075" width="38" height="154.34924999999998" fill="#4472C4"/><text x="756" y="249.65075000000002" font-size="16" font-weight="500">8,745</text><text x="756" y="444" font-size="18" fill="#394758">17</text>
+<rect x="801" y="281.6603" width="38" height="132.3397" fill="#4472C4"/><text x="820" y="271.6603" font-size="16" font-weight="500">7,498</text><text x="820" y="444" font-size="18" fill="#394758">18</text>
+<rect x="865" y="306.4762" width="38" height="107.5238" fill="#4472C4"/><text x="884" y="296.4762" font-size="16" font-weight="500">6,092</text><text x="884" y="444" font-size="18" fill="#394758">19</text>
+<rect x="929" y="403.35705" width="38" height="10.642949999999985" fill="#4472C4"/><text x="948" y="393.35705" font-size="16" font-weight="500">603</text><text x="948" y="444" font-size="18" fill="#394758">20</text>
+</g></svg>
