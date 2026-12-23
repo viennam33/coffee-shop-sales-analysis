@@ -50,9 +50,7 @@ Coffee and tea account for **69.7% of transactions**, while bakery is the third-
 
 Barista Espresso generated **$91,406 from 16,403 transactions**, compared with Brewed Chai Tea's **$77,082 from 17,183 transactions**. Product strategy should consider both popularity and revenue contribution, not volume alone.
 
-![Transactions by product category](images/transactions-by-category.jpg)
-
-![Top 15 products](images/top-15.png)
+![Transactions by product category and top 15 products, side by side](images/product-category-and-top-products.svg)
 
 ## 4. Business Recommendations
 
