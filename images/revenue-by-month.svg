@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" role="img" aria-labelledby="title description">
+<title id="title">Monthly Revenue</title><desc id="description">Monthly revenue January to June 2023 in US dollars.</desc>
+<rect width="1000" height="480" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#253445" text-anchor="middle">
+<text x="500" y="43" font-size="27" font-weight="600">Monthly Revenue</text>
+<path d="M 91.0 321.6 L 254.6 336.0 L 418.2 277.0 L 581.8 224.8 L 745.4 126.5 L 909.0 101.1" fill="none" stroke="#4472C4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="91" cy="321.6372" r="5.5" fill="#4472C4"/><text x="91" y="350.6372" font-size="19" fill="#394758">Jan</text><text x="91" y="373.6372" font-size="19" font-weight="600">$81,678</text>
+<circle cx="254.6" cy="336.023" r="5.5" fill="#4472C4"/><text x="254.6" y="365.023" font-size="19" fill="#394758">Feb</text><text x="254.6" y="388.023" font-size="19" font-weight="600">$76,145</text>
+<circle cx="418.2" cy="277.029" r="5.5" fill="#4472C4"/><text x="418.2" y="306.029" font-size="19" fill="#394758">Mar</text><text x="418.2" y="329.029" font-size="19" font-weight="600">$98,835</text>
+<circle cx="581.8" cy="224.7534" r="5.5" fill="#4472C4"/><text x="581.8" y="253.7534" font-size="19" fill="#394758">Apr</text><text x="581.8" y="276.7534" font-size="19" font-weight="600">$118,941</text>
+<circle cx="745.4" cy="126.50720000000001" r="5.5" fill="#4472C4"/><text x="745.4" y="155.5072" font-size="19" fill="#394758">May</text><text x="745.4" y="178.5072" font-size="19" font-weight="600">$156,728</text>
+<circle cx="909" cy="101.13640000000004" r="5.5" fill="#4472C4"/><text x="909" y="130.13640000000004" font-size="19" fill="#394758">Jun</text><text x="909" y="153.13640000000004" font-size="19" font-weight="600">$166,486</text>
+</g></svg>
