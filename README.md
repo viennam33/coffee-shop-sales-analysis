@@ -61,7 +61,7 @@ Barista Espresso generated **$91,406 from 16,403 transactions**, compared with B
 | 3 | Test beverage-and-bakery bundles and point-of-sale recommendations | Revenue per transaction, bundle uptake, margin |
 | 4 | Evaluate product performance using revenue, volume, and profitability | Revenue contribution, product margin |
 
-Transaction volume is a proxy for demand, not a count of unique customers. Staffing, inventory, and promotional recommendations should be validated using labor costs, margins, stock levels, and campaign results, which are not included in this dashboard.
+Transaction volume is a proxy for demand, not a count of unique customers. Staffing, inventory, and promotional recommendations should be validated using labor costs, margins, stock levels, and campaign results, which are not included in this dashboard. Pilot changes against comparable store, weekday, and time-of-day conditions before attributing improvements to staffing or promotions.
 
 ## 5. Analytical Approach
 
